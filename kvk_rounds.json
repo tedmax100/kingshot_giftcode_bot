@@ -18,5 +18,10 @@
     "issue": 5,
     "startDate": "2026-11-25",
     "status": "closed"
+  },
+  "5": {
+    "issue": 6,
+    "startDate": "2026-12-28",
+    "status": "open"
   }
 }
